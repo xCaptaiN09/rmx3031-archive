@@ -254,6 +254,15 @@
       "url": "https://archive.org/download/coloros-17-refined-rmx3031/Cos_17_RMX3031_Refined.zip",
       "changelog": "Changelog:\n• Fixed USB-C earphone and external USB DAC audio\n• Added Spatial Audio support for wired and USB headphones\n• Forced \"Disable HW overlays\" ON, persists across reboots with Developer Options OFF\n• Preinstalled full Google Play Store\n• Debloated unnecessary Chinese system apps\n\nAuthor: <HANDLE> (Refined Build)\n\nCredits:\n• Original ROM Developer: Frxncyyy\n• RMX3031 Port Fixes & Adaptation: Atrick11\n• Bug fixes: xCaptaiN09\n• Porting Guide: L0gan07\n• Francesco for the original Nord 2 ROM\n\nFastboot package. Extract, boot to fastboot, run flash.bat (Win) or ./flash.sh (Linux). Phone auto-reboots to TWRP. Sideload COS16/OOS16 kernel via ADB, format data, reboot.",
       "android": "17"
+    },
+    {
+      "name": "ColorOS 17 Global (RMX3031)",
+      "version": "17",
+      "date": "2026-12-02",
+      "size": "6.5GB",
+      "url": "https://archive.org/download/coloros-17-rmx3031-global/Cos17_X7Max_Global_Sha.zip",
+      "changelog": "Author ~ SharanDesai",
+      "android": "17"
     }
   ],
   "kernels": [
